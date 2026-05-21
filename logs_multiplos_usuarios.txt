@@ -1,0 +1,11 @@
+May 21 11:20:10 host sshd[2001]: Failed password for admin from 192.168.0.5
+May 21 11:20:11 host sshd[2001]: Failed password for admin from 192.168.0.5
+May 21 11:20:12 host sshd[2002]: Failed password for test from 192.168.0.5
+May 21 11:20:13 host sshd[2002]: Failed password for test from 192.168.0.5
+May 21 11:20:14 host sshd[2003]: Failed password for user from 192.168.0.5
+May 21 11:20:15 host sshd[2003]: Failed password for user from 192.168.0.5
+May 21 11:20:16 host sshd[2004]: Failed password for guest from 192.168.0.5
+May 21 11:20:17 host sshd[2004]: Failed password for guest from 192.168.0.5
+May 21 11:20:18 host sshd[2005]: Failed password for oracle from 192.168.0.5
+May 21 11:20:19 host sshd[2005]: Failed password for oracle from 192.168.0.5
+May 21 11:20:20 host sshd[2006]: Connection closed by authenticating user admin from 192.168.0.5 [preauth]

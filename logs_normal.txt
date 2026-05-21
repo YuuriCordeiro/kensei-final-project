@@ -1,0 +1,9 @@
+May 21 14:30:45 host sshd[3001]: Accepted password for user john from 192.168.0.10 port 42311 ssh2
+May 21 14:30:46 host sshd[3001]: pam_unix(sshd:session): session opened for user john by (uid=0)
+May 21 14:31:02 host sshd[3002]: Accepted publickey for user alice from 10.0.0.5 port 38921 ssh2
+May 21 14:31:03 host sshd[3002]: pam_unix(sshd:session): session opened for user alice by (uid=0)
+May 21 14:35:15 host sshd[3001]: pam_unix(sshd:session): session closed for user john
+May 21 14:35:16 host sshd[3002]: pam_unix(sshd:session): session closed for user alice
+May 21 14:40:22 host sshd[3003]: Accepted password for user bob from 192.168.1.20 port 55123 ssh2
+May 21 14:40:23 host sshd[3003]: pam_unix(sshd:session): session opened for user bob by (uid=0)
+May 21 14:45:30 host sshd[3003]: pam_unix(sshd:session): session closed for user bob
